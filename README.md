@@ -13,23 +13,15 @@ A parallel memory module using the AT28C256-15PU parallel EEPROM chip. The modul
 Each address and data line drives an LED through a 1 kΩ resistor to ground, so an LED is lit when its line is high. The address LEDs show the current contents of the shift registers, and the data LEDs show whatever is on the data bus, whether it's being written by the host or output by the EEPROM during a read.
 
 ## Pins
-1      VCC (+5V)
-2      NC
-3      DATA BIT 0
-4      NC
-5      DATA BIT 1
-6      NC
-7      DATA BIT 2
-8      /OUTPUT ENABLE (active low)
-9      DATA BIT 3
-10     /CHIP ENABLE (active low)
-11     DATA BIT 4
-12     /WRITE ENABLE (active low)
-13     DATA BIT 5
-14     SERIAL ADDRESS DATA
-15     DATA BIT 6
-16     SERIAL ADDRESS CLOCK
-17     DATA BIT 7
-18     /SERIAL ADDRESS CLEAR (active low)
-19     GND
-20     NC
+| Pin | Signal                | Pin | Signal                 |
+|-----|-----------------------|-----|------------------------|
+| 1   | VCC (+5V)             | 2   | NC                     |
+| 3   | DATA BIT 0            | 4   | NC                     |
+| 5   | DATA BIT 1            | 6   | NC                     |
+| 7   | DATA BIT 2            | 8   | /OUTPUT ENABLE         |
+| 9   | DATA BIT 3            | 10  | /CHIP ENABLE           |
+| 11  | DATA BIT 4            | 12  | /WRITE ENABLE          |
+| 13  | DATA BIT 5            | 14  | SERIAL ADDRESS DATA    |
+| 15  | DATA BIT 6            | 16  | SERIAL ADDRESS CLOCK   |
+| 17  | DATA BIT 7            | 18  | /SERIAL ADDRESS CLEAR  |
+| 19  | GND                   | 20  | NC                     |
